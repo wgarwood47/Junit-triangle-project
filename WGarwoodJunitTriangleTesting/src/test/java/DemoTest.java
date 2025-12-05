@@ -4,6 +4,10 @@
  * {@link Demo#main(String[])} and 
  * {@link Demo#isTriangle(double, double, double)}).
  */
+
+import static org.junit.Assert.*;
+import org.junit.Test;
+
 public class DemoTest {
     // --- Valid triangles ---
 
